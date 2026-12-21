@@ -1,13 +1,13 @@
 class Warpstream < Formula
   desc "WarpStream Kafka-compatible agent"
   homepage "https://warpstream.com"
-  version "v865"
+  version "v869"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_darwin_arm64_v865.tar.gz"
-      sha256 "6fb47fb0a21267645997318a72ad1ec29974b6005c42002f8a6e152debf051e3"
+      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_darwin_arm64_v869.tar.gz"
+      sha256 "cc70f777590c6141820c572803ab9d7a06a42ef7b010e580d82f04e31ed9ab48"
 
       def install
         bin.install "warpstream_agent_darwin_arm64" => "warpstream"
@@ -16,8 +16,8 @@ class Warpstream < Formula
     end
 
     on_intel do
-      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_darwin_amd64_v865.tar.gz"
-      sha256 "dc6b2fd4d2399adf77a5bd40ba7103e7c62f934e4ae192a37e9b05d9fd8ebfee"
+      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_darwin_amd64_v869.tar.gz"
+      sha256 "214384b005ef2bafafa7a35d05804bc284bb7f750ff9081ac9432f69aa08cc2d"
 
       def install
         bin.install "warpstream_agent_darwin_amd64" => "warpstream"
@@ -28,8 +28,8 @@ class Warpstream < Formula
 
   on_linux do
     on_arm do
-      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_linux_arm64_v865.tar.gz"
-      sha256 "50e422eca603f9e99af4f39f9b979e468ddbdc8d30efe2841b135ed70097dabb"
+      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_linux_arm64_v869.tar.gz"
+      sha256 "d3005201373b4f1bef5467e0307a349a573d1b625a7f49099764126920c11e95"
 
       def install
         bin.install "warpstream_agent_linux_arm64" => "warpstream"
@@ -38,8 +38,8 @@ class Warpstream < Formula
     end
 
     on_intel do
-      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_linux_amd64_v865.tar.gz"
-      sha256 "5481c36e611407fd11bcf255fd373a1934471d861006cb1d9ecba1bdddfd0075"
+      url "https://warpstream-public-us-east-1.s3.us-east-1.amazonaws.com/warpstream_agent_releases/warpstream_agent_linux_amd64_v869.tar.gz"
+      sha256 "d1fecc86d4dd2b0393a772705b046c28a19a1f44d1f3b9d4a7213801a20cfa76"
 
       def install
         bin.install "warpstream_agent_linux_amd64" => "warpstream"
